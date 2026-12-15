@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Estudio Contable D.V. en Tapalqué, provincia de Buenos Aires. Servicios contables e impositivos para trabajadores independientes, profesionales y pequeños negocios.">
+  <title>Estudio Contable D.V. | Asesoramiento contable e impositivo</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Estudio Contable D.V. - Inicio">
+      <img src="assets/logo-dv.png" alt="Logo Estudio Contable D.V.">
+      <span><strong>ESTUDIO CONTABLE</strong><b>D.V.</b></span>
+    </a>
+    <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="#inicio">Inicio</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#estudio">El estudio</a>
+      <a class="nav-cta" href="#contacto">Consultar</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow">TAPALQUÉ · PROVINCIA DE BUENOS AIRES</p>
+        <h1>Asesoramiento contable e impositivo para acompañar tus proyectos.</h1>
+        <p class="lead">Soluciones para trabajadores independientes, profesionales, responsables inscriptos y pequeños negocios.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#contacto">Realizar una consulta</a>
+          <a class="button secondary" href="#servicios">Conocer servicios</a>
+        </div>
+        <div class="hero-badges">
+          <span>Atención personalizada</span>
+          <span>•</span>
+          <span>Gestión impositiva integral</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-photo-card">
+          <img src="assets/hero-estudio.jpg" alt="Asesoramiento profesional en Estudio Contable D.V." onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+          <div class="hero-mark-fallback" style="display:none;">
+            <img src="assets/logo-dv.png" alt="Identidad visual del Estudio Contable D.V.">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="servicios">
+      <div class="section-heading">
+        <p class="eyebrow">CÓMO PODEMOS AYUDARTE</p>
+        <h2>Servicios contables e impositivos</h2>
+        <p>Acompañamiento profesional adaptado a las necesidades de tu actividad.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card">
+          <span class="service-icon">01</span>
+          <h3>Monotributistas</h3>
+          <p>Liquidación mensual, recategorizaciones, altas, bajas y orientación sobre obligaciones.</p>
+        </article>
+        <article class="service-card">
+          <span class="service-icon">02</span>
+          <h3>Trabajadores autónomos</h3>
+          <p>Orientación y asistencia con obligaciones fiscales y facturación, según cada situación.</p>
+        </article>
+        <article class="service-card">
+          <span class="service-icon">03</span>
+          <h3>Responsables inscriptos</h3>
+          <p>Asistencia en IVA, Ganancias y presentaciones impositivas.</p>
+        </article>
+        <article class="service-card">
+          <span class="service-icon">04</span>
+          <h3>Facturación</h3>
+          <p>Asesoramiento para emitir comprobantes y organizar la facturación de tu actividad.</p>
+        </article>
+        <article class="service-card">
+          <span class="service-icon">05</span>
+          <h3>Asesoramiento contable</h3>
+          <p>Consultas generales para profesionales, emprendedores y pequeños negocios.</p>
+        </article>
+        <article class="service-card">
+          <span class="service-icon">06</span>
+          <h3>Otras consultas</h3>
+          <p>Contanos qué necesitás y evaluaremos cómo podemos orientarte.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="about" id="estudio">
+      <div class="about-copy">
+        <p class="eyebrow">ESTUDIO CONTABLE D.V.</p>
+        <h2>Atención cercana y orientación profesional.</h2>
+        <p>Trabajamos para que puedas comprender y organizar tus obligaciones contables e impositivas. Contactanos para conversar sobre tu actividad y conocer las alternativas de asesoramiento.</p>
+      </div>
+      <div class="about-pillars">
+        <div class="pillar-item">
+          <strong>Claridad impositiva</strong>
+          <span>Explicaciones directas para organizar tus vencimientos y decisiones.</span>
+        </div>
+        <div class="pillar-item">
+          <strong>Seguimiento continuo</strong>
+          <span>Acompañamiento constante en recategorizaciones y presentaciones.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contacto">
+      <div class="section-heading">
+        <p class="eyebrow">ESTAMOS PARA AYUDARTE</p>
+        <h2>Realizá tu consulta</h2>
+        <p>Completá tus datos y contanos brevemente qué servicio necesitás.</p>
+      </div>
+      <form class="contact-form" id="contact-form">
+        <div class="form-row">
+          <label>Nombre y apellido
+            <input name="nombre" autocomplete="name" required maxlength="120" placeholder="Tu nombre">
+          </label>
+          <label>Correo electrónico
+            <input name="email" type="email" autocomplete="email" required maxlength="180" placeholder="nombre@correo.com">
+          </label>
+        </div>
+        <div class="form-row">
+          <label>Teléfono
+            <input name="telefono" autocomplete="tel" maxlength="40" placeholder="Tu teléfono o WhatsApp">
+          </label>
+          <label>Tipo de cliente
+            <select name="tipo_cliente" required>
+              <option value="">Seleccioná una opción</option>
+              <option>Monotributista</option>
+              <option>Trabajador autónomo</option>
+              <option>Responsable inscripto</option>
+              <option>Empresa o comercio</option>
+              <option>Profesional independiente</option>
+              <option>Otro</option>
+            </select>
+          </label>
+        </div>
+        <label>Servicio de interés
+          <select name="servicio" required>
+            <option value="">Seleccioná un servicio</option>
+            <option>Facturación</option>
+            <option>Liquidación de monotributo</option>
+            <option>Autónomos</option>
+            <option>IVA / Responsable inscripto</option>
+            <option>Impuesto a las Ganancias</option>
+            <option>Asesoramiento contable general</option>
+            <option>Otro / No estoy seguro</option>
+          </select>
+        </label>
+        <label>Mensaje
+          <textarea name="mensaje" rows="5" required maxlength="3000" placeholder="Escribí tu consulta..."></textarea>
+        </label>
+        <p class="privacy-note">No incluyas claves fiscales, contraseñas ni documentación confidencial en este formulario.</p>
+
+        <!-- Reemplazar SITE_KEY_AQUI por tu clave pública de Cloudflare Turnstile -->
+        <div class="cf-turnstile" data-sitekey="SITE_KEY_AQUI" data-theme="light"></div>
+
+        <button class="button primary" type="submit" id="submit-btn">Enviar consulta</button>
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-brand">
+      <img src="assets/logo-dv.png" alt="Logo Estudio Contable D.V.">
+      <strong>Estudio Contable D.V.</strong>
+    </div>
+    <p>Asesoramiento contable e impositivo.</p>
+    <p>Tapalqué, provincia de Buenos Aires.</p>
+    <a href="privacidad.html">Política de privacidad</a>
+    <small>© <span id="year"></span> Estudio Contable D.V. Todos los derechos reservados.</small>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
